@@ -4,41 +4,54 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout title="晓器" active="home">
   <section class="relative mx-auto flex min-h-[calc(100vh-8rem)] w-full max-w-5xl flex-col justify-center px-6 pb-24 pt-10 md:px-10">
+    <!-- Soft atmospheric washes -->
     <div
-      class="ink-float pointer-events-none absolute -right-10 top-8 h-64 w-64 rounded-full bg-[radial-gradient(circle_at_center,rgba(26,107,106,0.18),transparent_68%)] md:h-96 md:w-96"
+      class="ink-float pointer-events-none absolute -right-8 top-4 h-72 w-72 rounded-full bg-[radial-gradient(circle_at_center,rgba(26,107,106,0.2),transparent_68%)] md:h-[28rem] md:w-[28rem]"
       aria-hidden="true"
     ></div>
     <div
-      class="ink-float pointer-events-none absolute bottom-16 left-0 h-48 w-48 rounded-full bg-[radial-gradient(circle_at_center,rgba(240,217,168,0.35),transparent_70%)] md:h-72 md:w-72"
+      class="ink-float pointer-events-none absolute bottom-12 left-0 h-52 w-52 rounded-full bg-[radial-gradient(circle_at_center,rgba(240,217,168,0.4),transparent_70%)] md:h-80 md:w-80"
       aria-hidden="true"
-      style="animation-delay: -4s;"
+      style="animation-delay: -5s;"
     ></div>
 
-    <p class="reveal text-sm tracking-[0.28em] text-sea">xiaoqi.world</p>
+    <!-- Soft material vessel: quiet object-like presence, not a card grid -->
+    <div
+      class="vessel-glow pointer-events-none absolute right-4 top-1/2 hidden h-64 w-44 -translate-y-1/2 rounded-[42%_58%_48%_52%/52%_42%_58%_48%] bg-[radial-gradient(ellipse_at_35%_30%,rgba(255,255,255,0.75),rgba(212,228,240,0.35)_42%,rgba(26,107,106,0.18)_100%)] opacity-70 md:block lg:right-10 lg:h-80 lg:w-56"
+      aria-hidden="true"
+    ></div>
 
-    <h1
-      class="reveal reveal-delay-1 brand-breathe mt-8 font-display text-7xl font-semibold leading-none text-ink md:mt-10 md:text-9xl"
-    >
-      晓器
-    </h1>
+    <div class="relative max-w-2xl">
+      <p class="reveal text-sm tracking-[0.28em] text-sea">xiaoqi.world</p>
 
-    <p class="reveal reveal-delay-2 mt-10 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl">
-      用 AI 把活干快。零代码，纯工具流，手搓为王。
-    </p>
-
-    <div class="reveal reveal-delay-3 mt-14 flex flex-wrap items-center gap-4">
-      <a
-        href="/about"
-        class="inline-flex items-center bg-ink px-6 py-3.5 text-sm tracking-wide text-fog transition duration-300 hover:bg-sea-deep"
+      <h1
+        class="reveal reveal-delay-1 brand-breathe mt-8 font-display text-7xl font-semibold leading-none text-ink md:mt-10 md:text-9xl"
       >
-        认识晓器
-      </a>
-      <a
-        href="/projects"
-        class="inline-flex items-center border border-ink/20 px-6 py-3.5 text-sm tracking-wide text-ink transition duration-300 hover:border-sea hover:text-sea"
-      >
-        看看在做的事
-      </a>
+        晓器
+      </h1>
+
+      <p class="reveal reveal-delay-2 mt-10 max-w-xl font-display text-2xl leading-snug tracking-wide text-ink md:text-3xl">
+        把活干快，也把界面做出温度。
+      </p>
+
+      <p class="reveal reveal-delay-3 mt-6 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl">
+        用 AI 把活干快。零代码，纯工具流，手搓为王。
+      </p>
+
+      <div class="reveal reveal-delay-4 mt-14 flex flex-wrap items-center gap-4">
+        <a
+          href="/about"
+          class="inline-flex items-center bg-ink px-6 py-3.5 text-sm tracking-wide text-fog hover:bg-sea-deep"
+        >
+          认识晓器
+        </a>
+        <a
+          href="/projects"
+          class="glaze inline-flex items-center px-6 py-3.5 text-sm tracking-wide text-ink hover:border-sea/30 hover:text-sea"
+        >
+          看看在做的事
+        </a>
+      </div>
     </div>
   </section>
 </BaseLayout>

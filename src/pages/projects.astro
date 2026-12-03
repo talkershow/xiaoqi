@@ -49,22 +49,22 @@ const projects = [
                 index === 2 && "reveal-delay-3",
               ]}
             >
-              <article class="grid gap-6 py-12 transition-colors duration-300 md:grid-cols-[5rem_1fr_auto] md:items-baseline md:gap-10 md:py-16">
+              <article class="grid gap-6 px-1 py-14 md:grid-cols-[5rem_1fr_auto] md:items-baseline md:gap-12 md:px-3 md:py-20">
                 <span
-                  class="font-display text-sm tracking-[0.2em] text-sea/80 transition-colors duration-300 group-hover:text-sea"
+                  class="font-display text-sm tracking-[0.22em] text-sea/75 group-hover:text-sea"
                   aria-hidden="true"
                 >
                   {num}
                 </span>
                 <div class="min-w-0">
-                  <h2 class="font-display text-3xl font-semibold tracking-wide text-ink transition-transform duration-300 group-hover:translate-x-1 md:text-4xl lg:text-[2.75rem] lg:leading-tight">
+                  <h2 class="font-display text-3xl font-semibold tracking-wide text-ink group-hover:translate-x-1.5 md:text-4xl lg:text-[2.85rem] lg:leading-tight">
                     {project.title}
                   </h2>
-                  <p class="mt-5 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
+                  <p class="mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
                     {project.note}
                   </p>
                 </div>
-                <span class="text-xs tracking-[0.18em] text-ink-soft/70 transition-colors duration-300 group-hover:text-sea md:justify-self-end">
+                <span class="text-xs tracking-[0.18em] text-ink-soft/65 group-hover:text-sea md:justify-self-end">
                   {project.status}
                 </span>
               </article>
