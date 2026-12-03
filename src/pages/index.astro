@@ -1,0 +1,44 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="晓器" active="home">
+  <section class="relative mx-auto flex min-h-[calc(100vh-8rem)] w-full max-w-5xl flex-col justify-center px-6 pb-20 pt-8 md:px-10">
+    <div
+      class="ink-float pointer-events-none absolute -right-10 top-8 h-64 w-64 rounded-full bg-[radial-gradient(circle_at_center,rgba(26,107,106,0.18),transparent_68%)] md:h-96 md:w-96"
+      aria-hidden="true"
+    ></div>
+    <div
+      class="ink-float pointer-events-none absolute bottom-16 left-0 h-48 w-48 rounded-full bg-[radial-gradient(circle_at_center,rgba(240,217,168,0.35),transparent_70%)] md:h-72 md:w-72"
+      aria-hidden="true"
+      style="animation-delay: -4s;"
+    ></div>
+
+    <p class="reveal font-display text-sm tracking-[0.28em] text-sea">xiaoqi.world</p>
+
+    <h1
+      class="reveal reveal-delay-1 brand-breathe mt-6 font-display text-7xl font-semibold leading-none text-ink md:text-9xl"
+    >
+      晓器
+    </h1>
+
+    <p class="reveal reveal-delay-2 mt-8 max-w-xl text-lg leading-relaxed text-ink-soft md:text-xl">
+      用 AI 把活干快。零代码，纯工具流，手搓为王。
+    </p>
+
+    <div class="reveal reveal-delay-3 mt-12 flex flex-wrap items-center gap-4">
+      <a
+        href="/about"
+        class="inline-flex items-center bg-ink px-6 py-3 text-sm text-fog transition hover:bg-sea-deep"
+      >
+        认识晓器
+      </a>
+      <a
+        href="/projects"
+        class="inline-flex items-center border border-ink/20 px-6 py-3 text-sm text-ink transition hover:border-sea hover:text-sea"
+      >
+        看看在做的事
+      </a>
+    </div>
+  </section>
+</BaseLayout>
