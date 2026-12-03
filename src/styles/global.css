@@ -77,6 +77,14 @@
   .brand-breathe {
     animation: brand-breathe 5.5s ease-in-out infinite;
   }
+
+  .project-row {
+    transition: background-color 300ms ease;
+  }
+
+  .project-row:hover {
+    background-color: color-mix(in oklab, var(--color-sea) 4%, transparent);
+  }
 }
 
 @keyframes rise-in {
