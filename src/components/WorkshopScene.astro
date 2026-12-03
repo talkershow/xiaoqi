@@ -1,0 +1,405 @@
+---
+import "../styles/workshop.css";
+---
+
+<section
+  class="workshop"
+  id="workshop"
+  data-trunk="closed"
+  aria-label="晓器修理车间：可点击电动车互动导航"
+>
+  <div class="workshop__sky" aria-hidden="true"></div>
+  <div class="workshop__grain" aria-hidden="true"></div>
+
+  <div class="workshop__stage">
+    <svg
+      class="workshop__svg"
+      viewBox="0 0 1200 750"
+      role="img"
+      aria-labelledby="workshop-title workshop-desc"
+    >
+      <title id="workshop-title">晓器修理车间里的电动车与骑士</title>
+      <desc id="workshop-desc">
+        点击骑士前往关于，车把前往项目，车灯前往思绪；点击后备箱可打开并选择文件页面。也可使用顶部导航。
+      </desc>
+
+      <defs>
+        <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#eef3f6"></stop>
+          <stop offset="100%" stop-color="#d9d3c7"></stop>
+        </linearGradient>
+        <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#cfc6b8"></stop>
+          <stop offset="100%" stop-color="#b9b0a2"></stop>
+        </linearGradient>
+        <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2f8f88"></stop>
+          <stop offset="45%" stop-color="#1a6b6a"></stop>
+          <stop offset="100%" stop-color="#0f4a4a"></stop>
+        </linearGradient>
+        <linearGradient id="chromeGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f7f9fb"></stop>
+          <stop offset="50%" stop-color="#c5ced6"></stop>
+          <stop offset="100%" stop-color="#8a97a5"></stop>
+        </linearGradient>
+        <linearGradient id="seatGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#3a4552"></stop>
+          <stop offset="100%" stop-color="#1c2430"></stop>
+        </linearGradient>
+        <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#f0c7a8"></stop>
+          <stop offset="100%" stop-color="#d9a888"></stop>
+        </linearGradient>
+        <linearGradient id="jacketGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#2a3644"></stop>
+          <stop offset="100%" stop-color="#15202b"></stop>
+        </linearGradient>
+        <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffe7b0" stop-opacity="0.85"></stop>
+          <stop offset="70%" stop-color="#ffd27a" stop-opacity="0.2"></stop>
+          <stop offset="100%" stop-color="#ffd27a" stop-opacity="0"></stop>
+        </radialGradient>
+        <radialGradient id="headGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#fff6d2" stop-opacity="0.95"></stop>
+          <stop offset="55%" stop-color="#ffe08a" stop-opacity="0.35"></stop>
+          <stop offset="100%" stop-color="#ffe08a" stop-opacity="0"></stop>
+        </radialGradient>
+        <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1c2430" flood-opacity="0.18"></feDropShadow>
+        </filter>
+        <filter id="tinyShadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1c2430" flood-opacity="0.2"></feDropShadow>
+        </filter>
+      </defs>
+
+      <!-- Workshop room -->
+      <g aria-hidden="true">
+        <rect x="40" y="36" width="1120" height="678" rx="28" fill="url(#wallGrad)"></rect>
+        <!-- Pegboard / tools -->
+        <rect x="90" y="70" width="260" height="170" rx="12" fill="#d7ddd8" stroke="#b7c0b9" stroke-width="2"></rect>
+        <g stroke="#8a97a5" stroke-width="3" stroke-linecap="round" fill="none">
+          <path d="M120 110 h40"></path>
+          <path d="M140 110 v48"></path>
+          <path d="M190 105 h55"></path>
+          <circle cx="245" cy="105" r="8"></circle>
+          <path d="M120 175 h70"></path>
+          <path d="M210 160 v40"></path>
+          <path d="M250 160 v40"></path>
+        </g>
+        <text x="115" y="225" fill="#6d7a86" font-size="14" letter-spacing="2">WORKBENCH</text>
+
+        <!-- Workbench -->
+        <rect x="80" y="470" width="220" height="18" rx="4" fill="#8b6a45"></rect>
+        <rect x="95" y="488" width="28" height="70" fill="#6e5236"></rect>
+        <rect x="255" y="488" width="28" height="70" fill="#6e5236"></rect>
+        <ellipse cx="180" cy="465" rx="26" ry="10" fill="#c9d6d4" opacity="0.8"></ellipse>
+        <rect x="160" y="430" width="18" height="36" rx="3" fill="#1a6b6a"></rect>
+
+        <!-- Floor -->
+        <path d="M70 560 Q600 520 1130 560 L1130 690 Q600 720 70 690 Z" fill="url(#floorGrad)"></path>
+        <path d="M120 600 Q600 575 1080 605" stroke="#a89f92" stroke-width="2" fill="none" opacity="0.45"></path>
+        <path d="M160 640 Q600 615 1040 645" stroke="#a89f92" stroke-width="1.5" fill="none" opacity="0.3"></path>
+
+        <!-- Overhead lamp -->
+        <g class="workshop__lamp">
+          <path d="M760 36 v70" stroke="#8a97a5" stroke-width="4"></path>
+          <path d="M720 106 h80 l-12 28 h-56 z" fill="#3a4552"></path>
+          <ellipse cx="760" cy="160" rx="90" ry="48" fill="url(#lampGlow)"></ellipse>
+        </g>
+
+        <!-- Floating dust -->
+        <g class="workshop__dust" fill="#fff8e8" opacity="0.55">
+          <circle cx="430" cy="160" r="2.2"></circle>
+          <circle cx="510" cy="120" r="1.6"></circle>
+          <circle cx="880" cy="210" r="2"></circle>
+          <circle cx="940" cy="150" r="1.4"></circle>
+          <circle cx="620" cy="90" r="1.8"></circle>
+        </g>
+      </g>
+
+      <!-- Rider (About) -->
+      <g class="rider__idle" filter="url(#softShadow)">
+        <!-- legs -->
+        <path d="M286 470 q8 55 4 95" stroke="#2a3644" stroke-width="22" stroke-linecap="round" fill="none"></path>
+        <path d="M328 470 q10 55 18 95" stroke="#2a3644" stroke-width="22" stroke-linecap="round" fill="none"></path>
+        <ellipse cx="288" cy="572" rx="18" ry="8" fill="#1c2430"></ellipse>
+        <ellipse cx="348" cy="572" rx="18" ry="8" fill="#1c2430"></ellipse>
+        <!-- torso -->
+        <path
+          d="M270 340
+             C250 360 248 420 262 465
+             L350 465
+             C365 420 360 355 340 338
+             Z"
+          fill="url(#jacketGrad)"
+        ></path>
+        <!-- arm -->
+        <path d="M350 370 q48 18 62 55" stroke="#15202b" stroke-width="16" stroke-linecap="round" fill="none"></path>
+        <circle cx="416" cy="428" r="10" fill="url(#skinGrad)"></circle>
+        <!-- collar / scarf teal -->
+        <path d="M285 345 h55 c12 8 10 22 -4 28 h-50 c-12 -6 -12 -20 0 -28 z" fill="#1a6b6a"></path>
+        <!-- head -->
+        <circle cx="308" cy="300" r="34" fill="url(#skinGrad)"></circle>
+        <path d="M278 292 q30 -40 62 -6 q-34 10 -62 6 z" fill="#1c2430"></path>
+        <ellipse cx="297" cy="302" rx="3" ry="4" fill="#1c2430"></ellipse>
+        <ellipse cx="321" cy="302" rx="3" ry="4" fill="#1c2430"></ellipse>
+        <path d="M300 318 q10 8 20 0" stroke="#b8886e" stroke-width="2" fill="none" stroke-linecap="round"></path>
+
+        <a class="hotspot" href="/about" data-hotspot="rider" aria-label="关于晓器">
+          <rect class="hotspot__ring" x="240" y="255" width="150" height="330" rx="28"></rect>
+          <text class="hotspot__label" x="255" y="250">关于 · 骑士</text>
+        </a>
+      </g>
+
+      <!-- Scooter -->
+      <g class="scooter__idle" filter="url(#softShadow)">
+        <!-- shadow -->
+        <ellipse cx="700" cy="575" rx="250" ry="28" fill="#1c2430" opacity="0.14"></ellipse>
+
+        <!-- rear wheel -->
+        <g transform="translate(470 500)">
+          <circle r="62" fill="#1c2430"></circle>
+          <circle r="42" fill="#3a4552"></circle>
+          <circle r="14" fill="url(#chromeGrad)"></circle>
+          <g stroke="#8a97a5" stroke-width="3" opacity="0.7">
+            <path d="M0 -42 v84"></path>
+            <path d="M-42 0 h84"></path>
+            <path d="M-30 -30 l60 60"></path>
+            <path d="M-30 30 l60 -60"></path>
+          </g>
+        </g>
+
+        <!-- front wheel -->
+        <g transform="translate(900 505)">
+          <circle r="58" fill="#1c2430"></circle>
+          <circle r="38" fill="#3a4552"></circle>
+          <circle r="13" fill="url(#chromeGrad)"></circle>
+          <g stroke="#8a97a5" stroke-width="3" opacity="0.7">
+            <path d="M0 -38 v76"></path>
+            <path d="M-38 0 h76"></path>
+          </g>
+        </g>
+
+        <!-- deck / footboard -->
+        <path
+          d="M520 470
+             C580 455 720 450 820 465
+             L835 490
+             C730 505 590 510 525 498
+             Z"
+          fill="#24303c"
+        ></path>
+
+        <!-- main body fairing -->
+        <path
+          d="M500 360
+             C560 300 650 285 760 300
+             C820 310 860 340 885 390
+             L870 455
+             C780 430 640 425 545 445
+             C520 430 505 400 500 360
+             Z"
+          fill="url(#bodyGrad)"
+        ></path>
+        <!-- body highlight -->
+        <path
+          d="M560 330
+             C640 300 740 305 820 340
+             C800 355 700 345 620 355
+             C590 358 565 350 560 330
+             Z"
+          fill="#ffffff"
+          opacity="0.16"
+        ></path>
+
+        <!-- seat -->
+        <path
+          d="M560 320
+             C610 295 700 292 760 312
+             C745 340 650 348 590 345
+             C570 343 558 335 560 320
+             Z"
+          fill="url(#seatGrad)"
+        ></path>
+
+        <!-- front stem -->
+        <path d="M860 300 L900 470" stroke="url(#chromeGrad)" stroke-width="14" stroke-linecap="round"></path>
+        <path d="M860 300 L900 470" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.25"></path>
+
+        <!-- mudguard -->
+        <path d="M845 450 q55 -35 95 5" stroke="#0f4a4a" stroke-width="10" fill="none" stroke-linecap="round"></path>
+
+        <!-- brand mark on body -->
+        <text
+          x="640"
+          y="400"
+          fill="#e8f5f3"
+          font-family="Noto Serif SC, Songti SC, serif"
+          font-size="28"
+          letter-spacing="6"
+          opacity="0.85"
+        >晓器</text>
+
+        <!-- ========== Trunk (opens) ========== -->
+        <g id="trunk-group">
+          <!-- trunk box body -->
+          <rect x="430" y="300" width="120" height="100" rx="14" fill="#154f4e"></rect>
+          <rect x="438" y="308" width="104" height="84" rx="10" fill="#0f3d3c"></rect>
+
+          <!-- files fan out above/beside trunk when open -->
+          <g class="trunk-files" id="trunk-files">
+            <a class="trunk-file" href="/about" aria-label="文件：关于">
+              <g transform="translate(300 200) rotate(-12)">
+                <rect class="trunk-file__sheet" width="78" height="98" rx="6" fill="#f7f4ee" stroke="#d5cfc4" stroke-width="1.5"></rect>
+                <text x="14" y="30" fill="#1c2430" font-size="15" font-family="DM Sans, sans-serif">关于</text>
+                <text x="14" y="52" fill="#6d7a86" font-size="12">.page</text>
+                <path d="M14 68 h50" stroke="#e4ddd2" stroke-width="2"></path>
+                <path d="M14 78 h38" stroke="#e4ddd2" stroke-width="2"></path>
+              </g>
+            </a>
+            <a class="trunk-file" href="/projects" aria-label="文件：项目">
+              <g transform="translate(400 168) rotate(1)">
+                <rect class="trunk-file__sheet" width="78" height="98" rx="6" fill="#eef6f5" stroke="#c5d8d5" stroke-width="1.5"></rect>
+                <text x="14" y="30" fill="#1c2430" font-size="15" font-family="DM Sans, sans-serif">项目</text>
+                <text x="14" y="52" fill="#6d7a86" font-size="12">.page</text>
+                <path d="M14 68 h50" stroke="#d5e4e1" stroke-width="2"></path>
+                <path d="M14 78 h38" stroke="#d5e4e1" stroke-width="2"></path>
+              </g>
+            </a>
+            <a class="trunk-file" href="/thoughts" aria-label="文件：思绪">
+              <g transform="translate(505 205) rotate(11)">
+                <rect class="trunk-file__sheet" width="78" height="98" rx="6" fill="#fff8e8" stroke="#e5d6b0" stroke-width="1.5"></rect>
+                <text x="14" y="30" fill="#1c2430" font-size="15" font-family="DM Sans, sans-serif">思绪</text>
+                <text x="14" y="52" fill="#6d7a86" font-size="12">.page</text>
+                <path d="M14 68 h50" stroke="#eadfbe" stroke-width="2"></path>
+                <path d="M14 78 h38" stroke="#eadfbe" stroke-width="2"></path>
+              </g>
+            </a>
+            <g
+              class="hotspot trunk-close"
+              id="trunk-close"
+              role="button"
+              tabindex="0"
+              aria-label="关闭后备箱"
+              data-hotspot="trunk-close"
+            >
+              <rect x="455" y="405" width="52" height="24" rx="12" fill="#f7f4ee" stroke="#1a6b6a" stroke-width="1.5"></rect>
+              <text x="466" y="421" fill="#1a6b6a" font-size="12" font-family="DM Sans, sans-serif">关闭</text>
+            </g>
+          </g>
+
+          <!-- lid (hinged) — hotspot stays on lid so open files remain clickable -->
+          <g class="trunk-lid" id="trunk-lid">
+            <rect x="426" y="288" width="128" height="28" rx="10" fill="#1a6b6a"></rect>
+            <rect x="440" y="296" width="40" height="6" rx="3" fill="#2a9a90" opacity="0.7"></rect>
+            <circle cx="534" cy="302" r="4" fill="#c5ced6"></circle>
+            <g
+              class="hotspot"
+              id="trunk-hotspot"
+              role="button"
+              tabindex="0"
+              aria-controls="trunk-files"
+              aria-expanded="false"
+              aria-label="打开或关闭后备箱"
+              data-hotspot="trunk"
+            >
+              <rect class="hotspot__ring" x="420" y="282" width="140" height="42" rx="14"></rect>
+              <text class="hotspot__label" x="430" y="276">后备箱 · 文件</text>
+            </g>
+          </g>
+        </g>
+
+        <!-- ========== Handlebars → Projects ========== -->
+        <g>
+          <path d="M820 250 H960" stroke="url(#chromeGrad)" stroke-width="12" stroke-linecap="round"></path>
+          <path d="M820 250 H960" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity="0.3"></path>
+          <rect x="800" y="238" width="28" height="24" rx="8" fill="#1c2430"></rect>
+          <rect x="948" y="238" width="28" height="24" rx="8" fill="#1c2430"></rect>
+          <!-- mirror -->
+          <path d="M812 238 v-28 h-18" stroke="#8a97a5" stroke-width="4" fill="none" stroke-linecap="round"></path>
+          <ellipse cx="786" cy="210" rx="14" ry="18" fill="#c5ced6" stroke="#8a97a5" stroke-width="2"></ellipse>
+
+          <a class="hotspot" href="/projects" data-hotspot="handlebar" aria-label="项目：车把">
+            <rect class="hotspot__ring" x="790" y="220" width="200" height="55" rx="16"></rect>
+            <text class="hotspot__label" x="820" y="215">项目 · 车把</text>
+          </a>
+        </g>
+
+        <!-- ========== Headlight → Thoughts ========== -->
+        <g>
+          <ellipse cx="930" cy="360" rx="28" ry="34" fill="#f7f9fb" stroke="#c5ced6" stroke-width="4"></ellipse>
+          <ellipse class="headlight__glow" cx="955" cy="360" rx="70" ry="42" fill="url(#headGlow)"></ellipse>
+          <ellipse cx="930" cy="360" rx="14" ry="18" fill="#ffe08a" opacity="0.85"></ellipse>
+
+          <a class="hotspot" href="/thoughts" data-hotspot="headlight" aria-label="思绪：车灯">
+            <rect class="hotspot__ring" x="880" y="310" width="120" height="100" rx="22"></rect>
+            <text class="hotspot__label" x="900" y="305">思绪 · 车灯</text>
+          </a>
+        </g>
+      </g>
+    </svg>
+  </div>
+
+  <div class="workshop__hint">
+    <div>
+      <p class="workshop__brand">晓器</p>
+      <p class="workshop__cue">修理车间里的电动车——点骑士、车把、车灯，或打开后备箱里的文件页。</p>
+    </div>
+    <p class="workshop__legend">
+      <span><kbd>Tab</kbd> 切换热点</span>
+      <span><kbd>Enter</kbd> / 点击 打开</span>
+      <span><kbd>Esc</kbd> 关闭后备箱</span>
+      <span>顶部导航始终可用</span>
+    </p>
+  </div>
+</section>
+
+<script>
+  function initWorkshop() {
+    const root = document.getElementById("workshop");
+    const trunkBtn = document.getElementById("trunk-hotspot");
+    const trunkClose = document.getElementById("trunk-close");
+    if (!root || !trunkBtn || trunkBtn.dataset.bound === "1") return;
+    trunkBtn.dataset.bound = "1";
+
+    const setTrunk = (open) => {
+      root.dataset.trunk = open ? "open" : "closed";
+      trunkBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      trunkBtn.setAttribute("aria-label", open ? "关闭后备箱" : "打开后备箱");
+    };
+
+    const toggleTrunk = () => {
+      setTrunk(root.dataset.trunk !== "open");
+    };
+
+    const bindToggle = (el, onlyClose) => {
+      if (!el) return;
+      el.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopPropagation();
+        if (onlyClose) setTrunk(false);
+        else toggleTrunk();
+      });
+      el.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          if (onlyClose) setTrunk(false);
+          else toggleTrunk();
+        }
+      });
+    };
+
+    bindToggle(trunkBtn, false);
+    bindToggle(trunkClose, true);
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && root.dataset.trunk === "open") {
+        setTrunk(false);
+        trunkBtn.focus();
+      }
+    });
+  }
+
+  initWorkshop();
+  document.addEventListener("astro:page-load", initWorkshop);
+</script>
