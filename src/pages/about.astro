@@ -7,20 +7,22 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   description="一个用 AI 把活干快的前体制内中登。"
   active="about"
 >
-  <section class="mx-auto w-full max-w-3xl px-6 py-16 md:px-10 md:py-24">
-    <p class="reveal text-sm tracking-[0.24em] text-sea">关于</p>
-    <h1 class="reveal reveal-delay-1 mt-4 font-display text-4xl font-semibold tracking-wide text-ink md:text-5xl">
-      晓器
-    </h1>
+  <section class="mx-auto w-full max-w-5xl px-6 py-16 md:px-10 md:py-28">
+    <header class="reveal max-w-2xl">
+      <p class="text-sm tracking-[0.28em] text-sea">关于</p>
+      <h1 class="mt-5 font-display text-5xl font-semibold tracking-wide text-ink md:text-6xl">
+        晓器
+      </h1>
+    </header>
 
-    <div class="reveal reveal-delay-2 mt-10 space-y-6 text-lg leading-relaxed text-ink-soft">
+    <div class="reveal reveal-delay-1 mt-14 max-w-2xl space-y-8 text-lg leading-relaxed text-ink-soft md:mt-20 md:text-xl">
       <p>
         一个用 AI 把活干快的前体制内中登。零代码，纯工具流，做全平台 AI 自媒体。
       </p>
       <p>
         AI 时代，手搓为王——让你看到我的灵魂。
       </p>
-      <p class="text-base">
+      <p class="text-base md:text-lg">
         现居 Singapore。在 X 上是
         <a
           class="text-sea underline decoration-sea/30 underline-offset-4 transition hover:decoration-sea"
@@ -31,15 +33,22 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       </p>
     </div>
 
-    <dl class="reveal reveal-delay-3 mt-14 grid gap-8 border-t border-line pt-10 text-sm md:grid-cols-2">
-      <div>
-        <dt class="tracking-[0.18em] text-ink-soft/70">站点</dt>
-        <dd class="mt-2 text-ink">xiaoqi.world</dd>
+    <dl class="reveal reveal-delay-2 mt-20 grid gap-10 border-t border-line pt-12 text-sm md:mt-28 md:grid-cols-2 md:gap-16">
+      <div class="group">
+        <dt class="tracking-[0.2em] text-ink-soft/60">01 · 站点</dt>
+        <dd class="mt-4 font-display text-2xl text-ink transition-colors duration-300 group-hover:text-sea">
+          xiaoqi.world
+        </dd>
       </div>
-      <div>
-        <dt class="tracking-[0.18em] text-ink-soft/70">GitHub</dt>
-        <dd class="mt-2">
-          <a class="text-ink transition hover:text-sea" href="https://github.com/talkershow" target="_blank" rel="noopener noreferrer">
+      <div class="group">
+        <dt class="tracking-[0.2em] text-ink-soft/60">02 · GitHub</dt>
+        <dd class="mt-4 font-display text-2xl">
+          <a
+            class="text-ink transition-colors duration-300 hover:text-sea"
+            href="https://github.com/talkershow"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             talkershow
           </a>
         </dd>
